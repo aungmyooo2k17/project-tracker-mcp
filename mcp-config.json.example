@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "project-tracker": {
+      "command": "node",
+      "args": ["/full/path/to/project-tracker/mcp-server/server.js"]
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "name": "project-tracker-mcp",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "sqlite3": "^5.1.6"
+  },
+  "devDependencies": {},
+  "optionalDependencies": {
+    "marked": "^11.0.0",
+    "dompurify": "^3.0.8",
+    "jsdom": "^23.0.0"
+  }
+}

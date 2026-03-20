@@ -1,0 +1,18 @@
+[Unit]
+Description=Project Tracker Backend API Server
+After=network.target
+
+[Service]
+Type=simple
+User=techfreshcars
+WorkingDirectory=/Users/techfreshcars/personal-project/project-tracker/server
+Environment="NODE_ENV=production"
+Environment="PORT=5010"
+ExecStart=/usr/local/bin/node /Users/techfreshcars/personal-project/project-tracker/server/server.js
+Restart=always
+RestartSec=10
+StandardOutput=journal
+StandardError=journal
+
+[Install]
+WantedBy=multi-user.target

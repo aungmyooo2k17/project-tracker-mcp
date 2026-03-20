@@ -1,0 +1,14 @@
+# Project Tracker - Homebrew Dependencies (macOS)
+
+# Package Manager
+brew "node"
+
+# Optional: Useful tools for development
+brew "sqlite"  # SQLite command-line tools
+brew "watchman"  # File watcher for development
+
+# Taps (additional repositories)
+tap "homebrew/cask"
+
+# Casks (GUI applications)
+cask "visual-studio-code"  # Optional editor
